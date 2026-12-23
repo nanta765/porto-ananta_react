@@ -14,7 +14,7 @@ function ProjectDetail({ project }) {
 
   return (
     <div className="project-detail">
-      <div className="project-detail-hero">
+      <div className={`project-detail-hero${project.isPoster ? ' is-poster' : ''}`}>
         <ProjectGallery
           images={galleryImages}
           alt={project.title}

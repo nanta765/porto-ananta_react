@@ -156,6 +156,10 @@
   margin-bottom: 1.6rem;
   border: 1px solid var(--border);
 }
+.project-detail-hero.is-poster {
+  aspect-ratio: 3 / 4;
+  max-height: 580px;
+}
 .project-detail-image {
   width: 100%;
   height: 100%;
@@ -417,6 +421,10 @@
   .project-detail-hero {
     aspect-ratio: 16 / 10;
     margin-bottom: 1.2rem;
+  }
+  .project-detail-hero.is-poster {
+    aspect-ratio: 3 / 4;
+    max-height: 460px;
   }
   .project-gallery-arrow {
     width: 30px;
