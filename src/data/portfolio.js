@@ -45,15 +45,27 @@ export const navLinks = [
 export const skillCategories = [
   {
     category: "Frontend Development",
-    items: ["HTML5", "CSS3", "JavaScript", "React.js", "Responsive Web Design"],
+    items: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Tailwind CSS",
+      "Responsive Web Design",
+    ],
+  },
+  {
+    category: "Mobile Development",
+    items: ["Kotlin", "Jetpack Compose"],
   },
   {
     category: "Backend Development",
-    items: ["Node.js", "PHP", "Laravel", "REST API fundamentals"],
+    items: ["Node.js", "Express.js", "PHP", "Laravel", "REST API fundamentals"],
   },
   {
     category: "Database Management",
-    items: ["MariaDB", "PostgreSQL", "Relational Database Design"],
+    items: ["MariaDB", "PostgreSQL", "Supabase", "Relational Database Design"],
   },
   {
     category: "AI & Data Engineering",
@@ -63,40 +75,40 @@ export const skillCategories = [
       "Introductory Machine Learning",
       "Human Pose Estimation",
       "Random Forest",
+      "Gemini AI API",
     ],
   },
   {
     category: "Development Tools & AI IDEs",
-    items: ["Google Antigravity", "Kiro", "Git & GitHub"],
+    items: ["Google Antigravity", "Kiro", "Git & GitHub", "Android Studio"],
   },
 ];
 
 export const projects = [
   {
     title: "DapurHemat — AI Kitchen & Pantry Assistant",
-    role: "Full-Stack & Android Developer",
+    role: "Front-End & Database Developer",
     category: "Full-Stack Web, Android & AI Application",
-    projectType: "Personal Project: Full-Stack Web, Mobile & Applied AI",
+    projectType: "Course Project (Team of 3): Full-Stack Web, Mobile & AI",
     tags: [
       "React.js",
       "TypeScript",
       "Tailwind CSS",
-      "Express.js",
       "Supabase",
+      "PostgreSQL",
       "Kotlin Compose",
       "Gemini AI",
     ],
-    desc: "Aplikasi web dan native Android berbasis React, TypeScript, Express.js, Supabase (PostgreSQL), Kotlin Jetpack Compose, dan Gemini AI untuk mencatat struk belanja, memantau kesegaran stok dapur, mengekspor laporan pengeluaran ke CSV/Excel, serta menyusun rekomendasi resep dan rencana menu 7 hari sesuai anggaran.",
+    desc: "Aplikasi web dan Android untuk mencatat struk belanja, memantau kesegaran stok dapur, mengekspor laporan ke CSV/Excel, dan menyusun rekomendasi resep hemat berbasis Gemini AI.",
     explanation:
-      "Dibangun sebagai aplikasi full-stack lintas platform (Web dan native Android) yang menghubungkan frontend React + TypeScript + Tailwind CSS serta aplikasi Kotlin Jetpack Compose ke satu backend Express.js dan database PostgreSQL di Supabase (7 tabel dengan Row Level Security serta fallback in-memory). Integrasi server-side Gemini AI (@google/genai) memproses foto atau teks struk belanja menjadi catatan transaksi otomatis, merekomendasikan resep hemat dari stok dapur yang tersedia, dan menyusun rencana menu 7 hari sesuai batas anggaran, dilengkapi grafik pengeluaran Recharts, ekspor laporan ke CSV & Excel (.xlsx), serta fitur dapur bersama melalui header x-kitchen-id.",
+      "Proyek perkuliahan dalam tim 3 orang yang menggabungkan web (React, TypeScript, Tailwind CSS) dan Android (Kotlin Jetpack Compose) dengan backend Express.js serta database Supabase PostgreSQL. Pengguna dapat memindai struk belanja otomatis dengan Gemini AI, memantau stok beserta pengingat kedaluwarsa, melihat grafik pengeluaran, mengekspor laporan CSV/Excel, dan mendapatkan rekomendasi menu 7 hari sesuai anggaran.",
     keyContributions: [
-      "Merancang dan membangun REST API backend menggunakan Express.js dan Supabase PostgreSQL (7 tabel ber-Row Level Security: profil dapur, pantry, transaksi, item struk, resep, meal plan 7 hari, dan daftar belanja) dengan dukungan shared kitchen via header x-kitchen-id serta fallback in-memory.",
-      "Mengintegrasikan Gemini AI (@google/genai) di sisi server melalui endpoint /api/scan-receipt, /api/suggest-recipes, dan /api/meal-plan untuk membaca struk belanja secara otomatis, merekomendasikan resep dari stok dapur, dan menyusun menu 7 hari sesuai anggaran tanpa mengekspos API key di klien.",
-      "Mengembangkan web interface menggunakan React 19, TypeScript, Tailwind CSS, Recharts, dan SheetJS (xlsx) untuk pengelolaan stok bahan makanan dengan pengingat kedaluwarsa, visualisasi grafik pengeluaran mingguan, serta ekspor laporan ke CSV dan Excel (.xlsx).",
-      "Membangun aplikasi native Android menggunakan Kotlin, Jetpack Compose, Room, WorkManager, CameraX, ML Kit, dan Retrofit yang tersinkronisasi langsung dengan backend Express.js.",
+      "Mengembangkan antarmuka web (React 19, TypeScript, Tailwind CSS) dan tampilan Android (Kotlin Jetpack Compose) dalam tim 3 orang untuk pencatatan struk, manajemen stok, dan rekomendasi resep.",
+      "Merancang dan mengelola skema database Supabase PostgreSQL (7 tabel ber-Row Level Security: profil dapur, pantry, transaksi, item struk, resep, menu 7 hari, dan daftar belanja).",
+      "Menghubungkan pelacakan kedaluwarsa stok, grafik pengeluaran mingguan (Recharts), ekspor laporan CSV/Excel (.xlsx), dan fitur dapur bersama ke backend Express.js.",
     ],
     toolsNote:
-      "Express.js, Supabase PostgreSQL, Gemini AI SDK (@google/genai), Recharts, SheetJS (xlsx), serta Android Studio (Jetpack Compose, Room, CameraX, Retrofit).",
+      "React 19, TypeScript, Tailwind CSS, Supabase PostgreSQL, Express.js, Recharts, SheetJS (xlsx), dan Kotlin Jetpack Compose.",
     year: "2026",
     icon: "🍳",
     image: "/dapurhemat-portfolio-poster.png",
@@ -221,7 +233,7 @@ export const achievements = [
 export const stats = [
   { target: 4, label: "Projects" },
   { target: 4, label: "Certifications" },
-  { target: 20, label: "Technologies" },
+  { target: 28, label: "Technologies" },
   { target: 100, label: "% Committed" },
 ];
 
